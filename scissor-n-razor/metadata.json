@@ -1,0 +1,6 @@
+{
+  "name": "Scissor N Razor",
+  "description": "Premium luxury men's salon website with sophisticated styling, interactive booking, glassmorphism design, and elegant visual theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
